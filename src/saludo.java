@@ -1,10 +1,10 @@
 public class saludo{
     public static void main(String[] args){
-       String nomre =  System.out.pirntln("hola mundo ");
+      System.out.println(saludar("ferna"));
     }
 
     public static String saludar(string nombre){
-        return "jose" + nombre
+        return "jose" + nombre;
 
     }
 }
